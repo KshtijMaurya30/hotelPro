@@ -1,13 +1,4 @@
 # HotelPro | Hotel Property Management System
-
-\<p align="center">   \*\*A Modern and Interactive Hotel Management Dashboard\*\* \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/Storage-LocalStorage-blue?style=flat-square](https://img.shields.io/badge/Storage-LocalStorage-blue?style=flat-square)" alt="LocalStorage" />   \<img src="[https://img.shields.io/badge/Deployment-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white](https://img.shields.io/badge/Deployment-Netlify-00C7B7?style=flat-square\&logo=netlify\&logoColor=white)" alt="Netlify" /> \</p>
-
-\<p align="center">   \<a href="YOUR_LIVE_DEMO_URL">Live Demo\</a> •   \<a href="YOUR_GITHUB_REPOSITORY_URL">GitHub Repository\</a> \</p>
-
----
-
 ## Overview
 
 **HotelPro** is a frontend-based Hotel Property Management System designed to simplify and organize everyday hotel operations through a centralized web dashboard.

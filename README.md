@@ -143,7 +143,7 @@ HotelPro can be deployed as a static website using Netlify.
 ### Deployment Steps
 
 1. Push the project to a GitHub repository.
-2. Open [Netlify](https://hotelpro-i7a6.netlify.app/).
+2. Open [Netlify](https://www.netlify.com/).
 3. Sign in to your account.
 4. Select **Add new project**.
 5. Choose **Import an existing project**.
@@ -182,10 +182,8 @@ screenshots/
 └── billing.png
 ```
 
-Example:
-
-```markdown
-![HotelPro Dashboard](screenshots/dashboard.png)
+##Project Link
+Open [HotelPro](https://hotelpro-i7a6.netlify.app/).
 ```
 
 ## Future Enhancements

@@ -143,7 +143,7 @@ HotelPro can be deployed as a static website using Netlify.
 ### Deployment Steps
 
 1. Push the project to a GitHub repository.
-2. Open [Netlify](https://www.netlify.com/).
+2. Open [Netlify](https://hotelpro-i7a6.netlify.app/).
 3. Sign in to your account.
 4. Select **Add new project**.
 5. Choose **Import an existing project**.
@@ -232,13 +232,9 @@ It is intended for educational, demonstration, and portfolio purposes rather tha
 **Kshitij Maurya**
 
 BCA (Artificial Intelligence & Machine Learning)
-T.S. Mishra University
+T.S. Mishra University Lucknow
 
 - GitHub: [@KshtijMaurya30](https://github.com/KshtijMaurya30)
-
-## License
-
-This project is available under the MIT License. See the `LICENSE` file for details.
 
 ---
 HotelPro | Simplifying Hotel Management Through Technology

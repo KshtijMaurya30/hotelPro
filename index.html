@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <title>HotelPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#dashboard" aria-label="HotelPro dashboard">
+          <span class="brand-mark"
+            ><svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M4 20V9.5L12 4l8 5.5V20M8 20v-6h8v6M9 9h.01M15 9h.01"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+          ></span>
+          <span
+            >hotel<span class="brand-light">pro</span
+            ><small>PROPERTY MANAGEMENT</small></span
+          >
+        </a>
+        <div class="property-switch">
+          <span class="property-icon">H</span
+          ><span
+            ><b>KM Palace</b><small>Hazratganj, Lucknow · 84 rooms</small></span
+          ><span class="chevron">⌄</span>
+        </div>
+        <div class="nav-caption">WORKSPACE</div>
+        <nav class="nav-list" id="navList"></nav>
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <div class="help-badge">✦</div>
+            <b>Need a hand?</b>
+            <p>Our team is here to help you run a smoother stay.</p>
+            <button class="help-link" id="helpButton">
+              Visit help center <span>↗</span>
+            </button>
+          </div>
+          <button class="user-card" id="userMenu">
+            <span class="avatar avatar-purple">KM</span
+            ><span><b>Kshitij Maurya</b><small>Owner</small></span
+            ><span class="dots">···</span>
+          </button>
+        </div>
+      </aside>
+      <main class="main-area">
+        <header class="topbar">
+          <button
+            class="icon-button mobile-menu"
+            id="menuToggle"
+            aria-label="Toggle navigation"
+          >
+            ☰
+          </button>
+          <div class="breadcrumbs">
+            <span>Workspace</span><span class="slash">/</span
+            ><b id="breadcrumb">Overview</b>
+          </div>
+          <div class="top-actions">
+            <div class="date-label">
+              <span class="calendar-icon">▦</span><span id="todayLabel"></span>
+            </div>
+            <button
+              class="icon-button"
+              id="themeToggle"
+              title="Toggle dark mode"
+              aria-label="Toggle dark mode"
+            >
+              ◐</button
+            ><button
+              class="icon-button notification-trigger"
+              id="notificationButton"
+              title="Notifications"
+              aria-label="Notifications"
+            >
+              ♧<i></i></button
+            ><span class="top-avatar avatar avatar-purple">KM</span>
+          </div>
+        </header>
+        <section class="page-content" id="pageContent"></section>
+      </main>
+    </div>
+    <div id="modalRoot"></div>
+    <div class="toast" id="toast" role="status"></div>
+    <input
+      id="restoreInput"
+      type="file"
+      accept="application/json,.json"
+      hidden
+    />
+    <script src="app.js"></script>
+  </body>
+</html>

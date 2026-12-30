@@ -241,15 +241,6 @@ T.S. Mishra University
 This project is available under the MIT License. See the `LICENSE` file for details.
 
 ---
-
-\<p align="center">
-&#x20; \*\*HotelPro | Simplifying Hotel Management Through Technology\*\*
-\</p>
-
-\<p align="center">
-&#x20; Developed with ❤️ by Kshitij Maurya
-\</p>
-
-\<p align="center">
-&#x20; If you find this project useful, consider giving it a ⭐ on GitHub!
-\</p>
+HotelPro | Simplifying Hotel Management Through Technology
+Developed with ❤️ by Kshitij Maurya
+If you find this project useful, consider giving it a ⭐ on GitHub!
